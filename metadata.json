@@ -1,0 +1,6 @@
+{
+  "name": "Polyglot Sentinel",
+  "description": "An AI-powered chatbot that analyzes user sentiment and provides personalized recommendations using a multi-language inspired engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["Chatbot", "Sentiment Analysis", "Personalized Recommendations"]
+}
